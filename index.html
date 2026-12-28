@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EventHub 🎟️</h1>
+    <p>Discover Events. Book Your Tickets.</p>
+</header>
+
+<section class="container">
+    <h2>Upcoming Events</h2>
+
+    <input type="text" id="search"
+        placeholder="Search events..." oninput="displayEvents()">
+
+    <div id="eventList" class="events"></div>
+
+    <h2>My Bookings</h2>
+    <div id="bookingList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
